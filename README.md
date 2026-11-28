@@ -6,12 +6,12 @@
 
 **Make your images, GIFs and clips look better. On your PC, in one click.**
 
-[![Latest release](https://img.shields.io/github/v/release/lololyeye/aoze?style=flat-square&color=3dd6d0&label=download)](https://github.com/lololyeye/aoze/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/lololyeye/aoze/total?style=flat-square&color=3dd6d0)](https://github.com/lololyeye/aoze/releases)
+[![Latest release](https://img.shields.io/github/v/release/zero1fi/aoze?style=flat-square&color=3dd6d0&label=download)](https://github.com/zero1fi/aoze/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/zero1fi/aoze/total?style=flat-square&color=3dd6d0)](https://github.com/zero1fi/aoze/releases)
 [![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-0f141c?style=flat-square&logo=windows)](#-requirements)
 [![MIT License](https://img.shields.io/badge/license-MIT-0f141c?style=flat-square)](LICENSE)
 
-[**⬇ Download for Windows**](https://github.com/lololyeye/aoze/releases/latest) · [Website](https://aoze.fr) · [Support on Ko-fi ☕](https://ko-fi.com/aoze_support)
+[**⬇ Download for Windows**](https://github.com/zero1fi/aoze/releases/latest) · [Website](https://aoze.fr) · [Support on Ko-fi ☕](https://ko-fi.com/aoze_support)
 
 <br />
 
@@ -54,7 +54,7 @@ More examples, including Smooth Motion from 24 to 60 FPS, are on the [website](h
 
 ## 🚀 Get started in 3 steps
 
-1. **Download** `Aoze_<version>_x64-setup.exe` from the [latest release](https://github.com/lololyeye/aoze/releases/latest) and run it.
+1. **Download** `Aoze_<version>_x64-setup.exe` from the [latest release](https://github.com/zero1fi/aoze/releases/latest) and run it.
    It installs for your user only (no admin rights) and includes everything: FFmpeg, the AI engines and their models.
 2. **Open Aoze** and drop an image, a GIF or a clip anywhere in the window.
 3. **Pick a preset** (or adjust the options) and click **Process**. The result opens next to your original.
@@ -175,7 +175,7 @@ Settings, history and measured speeds: `%APPDATA%\app.aoze`. Cache and previews:
 <details>
 <summary><b>Something else went wrong</b></summary>
 
-Open *Diagnostics* and click **Copy diagnostic**, then [open an issue](https://github.com/lololyeye/aoze/issues) with it.
+Open *Diagnostics* and click **Copy diagnostic**, then [open an issue](https://github.com/zero1fi/aoze/issues) with it.
 </details>
 
 <br />
@@ -276,7 +276,7 @@ Aoze's own code is released under the [MIT License](LICENSE). It is built on the
 - **Convertir** : vidéo → GIF, GIF → vidéo, images → GIF, GIF → images.
 - **Simple** : un tutoriel guidé au premier lancement, un « ? » à côté de chaque option, des préréglages, et des mises à jour automatiques.
 
-**Installation** : téléchargez `Aoze_<version>_x64-setup.exe` depuis la [dernière version](https://github.com/lololyeye/aoze/releases/latest) et lancez-le. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur **Informations complémentaires** puis **Exécuter quand même** (l'installeur n'est pas encore signé). L'application est entièrement en français.
+**Installation** : téléchargez `Aoze_<version>_x64-setup.exe` depuis la [dernière version](https://github.com/zero1fi/aoze/releases/latest) et lancez-le. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur **Informations complémentaires** puis **Exécuter quand même** (l'installeur n'est pas encore signé). L'application est entièrement en français.
 
 </details>
 

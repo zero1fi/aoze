@@ -1,5 +1,5 @@
 // Every external link on the site comes from here.
-export const REPO = "lololyeye/aoze";
+export const REPO = "zero1fi/aoze";
 export const GITHUB_URL = `https://github.com/${REPO}`;
 export const RELEASES_URL = `${GITHUB_URL}/releases`;
 export const ISSUES_URL = `${GITHUB_URL}/issues`;

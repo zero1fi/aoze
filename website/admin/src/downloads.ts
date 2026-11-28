@@ -2,12 +2,12 @@ import type { Release } from "./types";
 
 /** Pre-release holding the installer copies that latest.json points to. */
 export const UPDATES_TAG = "updates";
-export const RELEASES_URL = "https://github.com/lololyeye/aoze/releases";
+export const RELEASES_URL = "https://github.com/zero1fi/aoze/releases";
 
 export const publicReleases = (list: Release[]): Release[] => list.filter((r) => !r.prerelease);
 
 /** latest.json is fetched by every installed copy that checks for updates, while its release is the latest. */
-export const updateChecks = (r: Release): number => r.assets.find((a) => a.name === "latest.json")?.downloads ?? 0;
+export const updateChecks = (r: Release): number => r.assets.filter((a) => a.name === "latest.json" || a.name === "latest-v2.json").reduce((n, a) => n + a.downloads, 0);
 
 /**
  * GitHub's counters, split by who fetches the file. The updater's copy is replaced at each release,

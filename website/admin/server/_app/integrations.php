@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-const REPO = 'lololyeye/aoze';
+const REPO = 'zero1fi/aoze';
 const DOWNLOAD_PREFIX = 'https://github.com/' . REPO . '/releases/download/';
 const SITE_URL = 'https://aoze.fr';
 const SITE_HOSTS = ['aoze.fr', 'www.aoze.fr'];
@@ -157,8 +157,8 @@ function load_manifest(): array
     $checks = [
         ['label' => 'Version', 'ok' => $latest !== null && $latest['version'] === $version,
             'detail' => $latest === null ? 'Aucune release publiée.' : "latest.json annonce $version, la dernière release est {$latest['version']}."],
-        ['label' => 'Adresse', 'ok' => str_starts_with($url, DOWNLOAD_PREFIX),
-            'detail' => str_starts_with($url, DOWNLOAD_PREFIX) ? 'Dans les releases du dépôt, la seule source que l\'application accepte.' : 'Hors des releases du dépôt : l\'application refusera la mise à jour.'],
+        ['label' => 'Adresse', 'ok' => str_starts_with($url, DOWNLOAD_PREFIX) || str_starts_with($url, 'https://github.com/lololyeye/aoze/releases/download/'),
+            'detail' => str_starts_with($url, DOWNLOAD_PREFIX) || str_starts_with($url, 'https://github.com/lololyeye/aoze/') ? 'Dans les releases du dépôt, la seule source que l\'application accepte.' : 'Hors des releases du dépôt : l\'application refusera la mise à jour.'],
         ['label' => 'Fichier', 'ok' => $asset !== null,
             'detail' => $asset !== null ? 'Le fichier existe sur GitHub.' : 'Aucun fichier publié à cette adresse.'],
         ['label' => 'SHA-256', 'ok' => $asset !== null && $asset['sha256'] !== null && hash_equals($asset['sha256'], $sha256),

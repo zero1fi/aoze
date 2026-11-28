@@ -40,7 +40,7 @@ as separate programs and does not link to them. The exact build bundled in this 
 - FFmpeg source at that commit: <https://github.com/FFmpeg/FFmpeg/commit/92611900bb>
 - Build scripts and the versions of every library compiled in: <https://github.com/BtbN/FFmpeg-Builds>
 
-If any of these links stops working, open an issue on <https://github.com/lololyeye/aoze>
+If any of these links stops working, open an issue on <https://github.com/zero1fi/aoze>
 and the corresponding source code will be provided.
 
 ## Libraries compiled into Aoze

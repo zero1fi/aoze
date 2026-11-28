@@ -23,7 +23,7 @@ use tauri_plugin_updater::{Update, UpdaterExt};
 use crate::core::Core;
 
 /// The only place installers are downloaded from.
-const DOWNLOAD_PREFIX: &str = "https://github.com/lololyeye/aoze/releases/download/";
+const DOWNLOAD_PREFIX: &str = "https://github.com/zero1fi/aoze/releases/download/";
 /// Platform key of the Windows installer in latest.json.
 const PLATFORM: &str = "windows-x86_64";
 const TIMEOUT: Duration = Duration::from_secs(30);

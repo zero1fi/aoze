@@ -70,14 +70,14 @@ the repository being public.
 The cron command, with the domain's folder as cPanel → *Domaines* shows it (`~/aoze.fr` here):
 
 ```sh
-( R="$HOME/.aoze-site.git"; W="$HOME/aoze.fr"; { [ -d "$R" ] || git init -q --bare "$R"; } && git --git-dir="$R" fetch -q --depth 1 https://github.com/lololyeye/aoze.git site && git --git-dir="$R" cat-file -e FETCH_HEAD:index.html && git --git-dir="$R" --work-tree="$W" reset -q --hard FETCH_HEAD && git --git-dir="$R" gc -q --prune=now ) >> "$HOME/aoze-deploy.log" 2>&1
+( R="$HOME/.aoze-site.git"; W="$HOME/aoze.fr"; { [ -d "$R" ] || git init -q --bare "$R"; } && git --git-dir="$R" fetch -q --depth 1 https://github.com/zero1fi/aoze.git site && git --git-dir="$R" cat-file -e FETCH_HEAD:index.html && git --git-dir="$R" --work-tree="$W" reset -q --hard FETCH_HEAD && git --git-dir="$R" gc -q --prune=now ) >> "$HOME/aoze-deploy.log" 2>&1
 ```
 
 `public/.htaccess` sends `http://` and `www.` to `https://aoze.fr`, old `/aoze/...` paths to the same
 page, serves the 404 page, and sets the security and cache headers. The installers, `latest.json` and
 the app's updates stay on GitHub Releases: moving the site changes nothing for them.
 
-The former address, https://lololyeye.github.io/aoze/, is still published by the same workflow, but
+The former address, https://zero1fi.github.io/aoze/, is still published by the same workflow, but
 only as redirect pages (`scripts/pages-redirects.sh`): each page sends visitors to the same page on
 aoze.fr, keeping the query and the anchor.
 

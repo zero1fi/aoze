@@ -30,7 +30,10 @@ const read = (cmd, args, cwd) =>
   execFileSync(cmd, args, { cwd, encoding: "utf8", maxBuffer: 1 << 28 });
 
 // 1. Version and release notes
-const REPO = "lololyeye/aoze";
+const REPO = "zero1fi/aoze";
+// The account was renamed. Aoze 1.3.1 and older only download from the former address
+// (GitHub redirects it), so their manifest, latest.json, keeps using it.
+const LEGACY_REPO = "lololyeye/aoze";
 const pkgVersion = JSON.parse(await readFile(join(root, "package.json"), "utf8")).version;
 const confVersion = JSON.parse(await readFile(join(tauri, "tauri.conf.json"), "utf8")).version;
 const cargoVersion = (await readFile(join(tauri, "Cargo.toml"), "utf8")).match(/^version = "([^"]+)"/m)[1];
@@ -110,7 +113,10 @@ const manifest = {
   },
   releaseNotes: notes,
 };
-await writeFile(join(out, "latest.json"), JSON.stringify(manifest, null, 2) + "\n");
+await writeFile(join(out, "latest-v2.json"), JSON.stringify(manifest, null, 2) + "\n");
+const legacy = structuredClone(manifest);
+legacy.platforms["windows-x86_64"].url = url.replace(REPO, LEGACY_REPO);
+await writeFile(join(out, "latest.json"), JSON.stringify(legacy, null, 2) + "\n");
 await writeFile(join(out, "RELEASE_NOTES.md"), releaseMarkdown(notes.en, installerSha));
 
 const sums = [];

@@ -7,7 +7,7 @@ import { card, confirmAction, panel, pill, row, toast } from "../ui";
 
 const PUBLIC_LINKS: [string, string][] = [
   ["Téléchargement", "Dernière release GitHub, choisie automatiquement"],
-  ["Code source", "https://github.com/lololyeye/aoze"],
+  ["Code source", "https://github.com/zero1fi/aoze"],
   ["Soutien", "https://ko-fi.com/aoze_support"],
   ["Contact", "contact@aoze.fr"],
 ];

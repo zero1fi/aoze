@@ -87,11 +87,18 @@ it by the `_x64-setup.exe` suffix, and the app refuses any other name.
 
 ## Updates
 
-Aoze 1.1.0 and later check `https://github.com/lololyeye/aoze/releases/latest/download/latest.json`
+The GitHub account was renamed from `lololyeye` to `zero1fi`, so a release carries two manifests,
+and both must be uploaded:
+
+- `latest.json` for Aoze 1.1.0 to 1.3.1, which only accept the former address (GitHub redirects it
+  as long as nobody else takes the name `lololyeye`);
+- `latest-v2.json` for later versions, with the new address.
+
+Later versions check `https://github.com/zero1fi/aoze/releases/latest/download/latest-v2.json`
 at launch (Settings → Updates turns it off). When a newer version is announced:
 
 1. the app shows its notes and asks; nothing is downloaded before "Update now";
-2. the installer is downloaded only from `https://github.com/lololyeye/aoze/releases/download/`
+2. the installer is downloaded only from `https://github.com/zero1fi/aoze/releases/download/`
    (any other URL is refused), then checked: its minisign signature against the public key
    built into the app (`plugins.updater.pubkey` in `tauri.conf.json`), the version recorded in
    that signature against the announced one (`requireSignedVersion`: an older signed installer

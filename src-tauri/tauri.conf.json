@@ -86,7 +86,7 @@
     "updater": {
       "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEM0NEI1MjExRTVDNzAzMzMKUldRekE4ZmxFVkpMeEtNZmgwN0lpZlNCRzB2Sm14NkJUaUppWXRJaVVKOSttck5IQ1NReVRNdWkK",
       "endpoints": [
-        "https://github.com/lololyeye/aoze/releases/latest/download/latest.json"
+        "https://github.com/zero1fi/aoze/releases/latest/download/latest-v2.json"
       ],
       "requireSignedVersion": true,
       "windows": {
