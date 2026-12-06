@@ -1,17 +1,13 @@
 <div align="center">
 
-<img src="src-tauri/icons/128x128@2x.png" width="104" alt="Aoze logo" />
+<img src=".github/assets/banner.svg" width="100%" alt="AOZE — upscale, smooth, compress. 100% local." />
 
-# Aoze
+[![Download](https://img.shields.io/github/v/release/zero1fi/aoze?style=for-the-badge&labelColor=0d0b0c&color=d3141c&label=download&logo=github)](https://github.com/zero1fi/aoze/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/zero1fi/aoze/total?style=for-the-badge&labelColor=0d0b0c&color=d3141c&label=downloads)](https://github.com/zero1fi/aoze/releases)
+[![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-ebe5d8?style=for-the-badge&labelColor=0d0b0c&logo=windows&logoColor=ebe5d8)](#第六話--requirements)
+[![MIT](https://img.shields.io/badge/license-MIT-ebe5d8?style=for-the-badge&labelColor=0d0b0c)](LICENSE)
 
-**Make your images, GIFs and clips look better. On your PC, in one click.**
-
-[![Latest release](https://img.shields.io/github/v/release/zero1fi/aoze?style=flat-square&color=3dd6d0&label=download)](https://github.com/zero1fi/aoze/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/zero1fi/aoze/total?style=flat-square&color=3dd6d0)](https://github.com/zero1fi/aoze/releases)
-[![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-0f141c?style=flat-square&logo=windows)](#-requirements)
-[![MIT License](https://img.shields.io/badge/license-MIT-0f141c?style=flat-square)](LICENSE)
-
-[**⬇ Download for Windows**](https://github.com/zero1fi/aoze/releases/latest) · [Website](https://aoze.fr) · [Support on Ko-fi ☕](https://ko-fi.com/aoze_support)
+**[⬇ Download for Windows](https://github.com/zero1fi/aoze/releases/latest)** &nbsp;·&nbsp; [Website](https://aoze.fr) &nbsp;·&nbsp; [Ko-fi ☕](https://ko-fi.com/aoze_support) &nbsp;·&nbsp; [🇫🇷 Français](#fr)
 
 <br />
 
@@ -21,14 +17,18 @@
 
 <br />
 
+> [!TIP]
+> **Make your images, GIFs and clips look better. On your PC, in one click.**
+> Upscale, clean up, smooth and compress, 100 % local, on your own GPU.
+
 Aoze is a free Windows app that **upscales, cleans up, smooths and compresses** your images, GIFs and short videos. Drop a file, pick a size or a preset, click once. Aoze takes care of FFmpeg, codecs, AI models and your graphics card for you.
 
 > **Nothing leaves your computer.** No account, no upload, no telemetry, no API key.
 > The only network request is the update check at launch, and you can turn it off.
 
-<br />
+<p align="center"><img src=".github/assets/divider.svg" width="100%" alt="" /></p>
 
-## ✨ Why Aoze
+## 第一話 — Why Aoze
 
 |  |  |
 |---|---|
@@ -37,9 +37,9 @@ Aoze is a free Windows app that **upscales, cleans up, smooths and compresses** 
 | ⚡ **Uses your GPU** | Any Vulkan GPU (NVIDIA, AMD, Intel, integrated). No GPU? It falls back to the CPU automatically. |
 | 🧭 **Honest** | Real progress, real sizes, real frame rates. No fake "quality %", and it tells you when something could not be done. |
 
-<br />
+<p align="center"><img src=".github/assets/divider.svg" width="100%" alt="" /></p>
 
-## 🖼️ Before / after
+## 第二話 — Before / after
 
 <table>
   <tr>
@@ -50,9 +50,9 @@ Aoze is a free Windows app that **upscales, cleans up, smooths and compresses** 
 
 More examples, including Smooth Motion from 24 to 60 FPS, are on the [website](https://aoze.fr).
 
-<br />
+<p align="center"><img src=".github/assets/divider.svg" width="100%" alt="" /></p>
 
-## 🚀 Get started in 3 steps
+## 第三話 — Get started in 3 steps
 
 1. **Download** `Aoze_<version>_x64-setup.exe` from the [latest release](https://github.com/zero1fi/aoze/releases/latest) and run it.
    It installs for your user only (no admin rights) and includes everything: FFmpeg, the AI engines and their models.
@@ -65,9 +65,9 @@ More examples, including Smooth Motion from 24 to 60 FPS, are on the [website](h
 
 Installed copies **update themselves**: when a new version is out, Aoze shows what changed and installs it in one click. Every update is checked first (official GitHub release only, Aoze's signature, SHA-256).
 
-<br />
+<p align="center"><img src=".github/assets/divider.svg" width="100%" alt="" /></p>
 
-## 🎨 What it can do
+## 第四話 — What it can do
 
 ### Images & GIFs
 
@@ -105,17 +105,17 @@ Change a file's format without thinking about it: **video → GIF**, **GIF → v
 - 🖥️ **Adapts to your PC**: on a modest graphics card, Aoze picks lighter settings, smaller GPU work units and a lighter preview, so the rest of your computer stays smooth. If the GPU runs out of memory, it retries with something lighter instead of failing.
 - 🌗 Dark and light themes, English and French.
 
-<br />
+<p align="center"><img src=".github/assets/divider.svg" width="100%" alt="" /></p>
 
-## 🔒 Privacy
+## 第五話 — Privacy
 
 - Every file is processed **on your computer**. Nothing is uploaded, ever.
 - No account, no analytics, no telemetry.
 - The only network request is the **update check** at launch (the version file of this repository's releases). Turn it off in *Settings → Updates*.
 
-<br />
+<p align="center"><img src=".github/assets/divider.svg" width="100%" alt="" /></p>
 
-## 💻 Requirements
+## 第六話 — Requirements
 
 | | Minimum | Recommended |
 |---|---|---|
@@ -126,9 +126,9 @@ Change a file's format without thinking about it: **video → GIF**, **GIF → v
 
 Video encoding uses your GPU when it can (NVIDIA NVENC, AMD AMF, Intel Quick Sync) and the CPU otherwise.
 
-<br />
+<p align="center"><img src=".github/assets/divider.svg" width="100%" alt="" /></p>
 
-## ❓ FAQ & troubleshooting
+## 第七話 — FAQ & troubleshooting
 
 <details>
 <summary><b>Windows says "Windows protected your PC"</b></summary>
@@ -178,9 +178,9 @@ Settings, history and measured speeds: `%APPDATA%\app.aoze`. Cache and previews:
 Open *Diagnostics* and click **Copy diagnostic**, then [open an issue](https://github.com/zero1fi/aoze/issues) with it.
 </details>
 
-<br />
+<p align="center"><img src=".github/assets/divider.svg" width="100%" alt="" /></p>
 
-## 🛠️ For developers
+## 第八話 — For developers
 
 Aoze is built with **Tauri 2** (Rust) and **React 19** (TypeScript). The heavy lifting is done by bundled, unmodified command-line engines driven from Rust.
 
@@ -249,9 +249,9 @@ media.rs →  ffprobe / ffmpeg, hardware encoder detection
 The video engine, its measurements and the choices behind it are documented in [docs/VIDEO_ENGINE.md](docs/VIDEO_ENGINE.md).
 </details>
 
-<br />
+<p align="center"><img src=".github/assets/divider.svg" width="100%" alt="" /></p>
 
-## 🙏 Credits & licences
+## 第九話 — Credits & licences
 
 Aoze's own code is released under the [MIT License](LICENSE). It is built on the work of others, whose licences ship with the app and are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md):
 
@@ -262,8 +262,9 @@ Aoze's own code is released under the [MIT License](LICENSE). It is built on the
 - Welcome voice and tutorial announcements made with **[Piper](https://github.com/rhasspy/piper)** (en_US *hfc_female* voice, CC BY 4.0).
 - Tauri 2, React 19, TypeScript, Zustand, Radix UI, Motion and Lucide.
 
-<br />
+<p align="center"><img src=".github/assets/divider.svg" width="100%" alt="" /></p>
 
+<a name="fr"></a>
 <details>
 <summary><b>🇫🇷 En français</b></summary>
 
@@ -282,8 +283,10 @@ Aoze's own code is released under the [MIT License](LICENSE). It is built on the
 
 <br />
 
+<p align="center"><img src=".github/assets/end.svg" width="100%" alt="To be continued" /></p>
+
 <div align="center">
 
-<sub>Made for aoxy, by zero · <a href="https://ko-fi.com/aoze_support">Support Aoze on Ko-fi</a> ☕</sub>
+<sub><b>AOZE</b> · made for aoxy, by <a href="https://github.com/zero1fi">zero</a> · <a href="https://ko-fi.com/aoze_support">Support Aoze on Ko-fi</a> ☕<br />第二話 → <a href="https://github.com/zero1fi/WindowsUltimate">Windows Ultimate</a>, to fix what slows your PC down.</sub>
 
 </div>
