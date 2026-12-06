@@ -7,7 +7,7 @@
 [![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-ebe5d8?style=for-the-badge&labelColor=0d0b0c&logo=windows&logoColor=ebe5d8)](#第六話--requirements)
 [![MIT](https://img.shields.io/badge/license-MIT-ebe5d8?style=for-the-badge&labelColor=0d0b0c)](LICENSE)
 
-**[⬇ Download for Windows](https://github.com/zero1fi/aoze/releases/latest)** &nbsp;·&nbsp; [Website](https://aoze.fr) &nbsp;·&nbsp; [Ko-fi ☕](https://ko-fi.com/aoze_support) &nbsp;·&nbsp; [🇫🇷 Français](#fr)
+**[⬇ Download for Windows](https://github.com/zero1fi/aoze/releases/latest)** &nbsp;&nbsp;┃&nbsp;&nbsp; [Website](https://aoze.fr) &nbsp;&nbsp;┃&nbsp;&nbsp; [Ko-fi ☕](https://ko-fi.com/aoze_support) &nbsp;&nbsp;┃&nbsp;&nbsp; [🇫🇷 Français](#fr)
 
 <br />
 
@@ -43,8 +43,8 @@ Aoze is a free Windows app that **upscales, cleans up, smooths and compresses** 
 
 <table>
   <tr>
-    <td align="center"><img src="website/public/demo/image-original.jpg" width="400" alt="Original, 400 × 250" /><br /><sub><b>Original</b> · 400 × 250</sub></td>
-    <td align="center"><img src="website/public/demo/image-enhanced.webp" width="400" alt="Enhanced by Aoze, 1600 × 1000" /><br /><sub><b>Aoze, 4×</b> · 1600 × 1000, noise removed</sub></td>
+    <td align="center"><img src="website/public/demo/image-original.jpg" width="400" alt="Original, 400 × 250" /><br /><sub><b>Original</b> ┃ 400 × 250</sub></td>
+    <td align="center"><img src="website/public/demo/image-enhanced.webp" width="400" alt="Enhanced by Aoze, 1600 × 1000" /><br /><sub><b>Aoze, 4×</b> ┃ 1600 × 1000, noise removed</sub></td>
   </tr>
 </table>
 
@@ -220,8 +220,8 @@ produces the per-user NSIS installer in `src-tauri/target/release/bundle/nsis/`.
 <summary><b>How it fits together</b></summary>
 
 ```
-React UI  (Home · Image & GIF · Clip · Convert · History · Settings · Help)
-   ↓  Zustand stores · services/api.ts (the only place calling Tauri)
+React UI  (Home / Image & GIF / Clip / Convert / History / Settings / Help)
+   ↓  Zustand stores / services/api.ts (the only place calling Tauri)
 Rust commands
    ↓
 core / queue        one GPU worker, real progress events
@@ -233,7 +233,7 @@ core / queue        one GPU worker, real progress events
    │    ├─ beat.rs      Beat Sync
    │    └─ color.rs     HDR, looks and LUTs (one 3D LUT per clip)
    └─ convert.rs    video ↔ GIF, images → GIF, GIF → frames
-engine/  →  waifu2x-ncnn-vulkan · realesrgan-ncnn-vulkan · rife-ncnn-vulkan  →  Vulkan
+engine/  →  waifu2x-ncnn-vulkan / realesrgan-ncnn-vulkan / rife-ncnn-vulkan  →  Vulkan
 media.rs →  ffprobe / ffmpeg, hardware encoder detection
 ```
 
@@ -287,6 +287,6 @@ Aoze's own code is released under the [MIT License](LICENSE). It is built on the
 
 <div align="center">
 
-<sub><b>AOZE</b> · made for aoxy, by <a href="https://github.com/zero1fi">zero</a> · <a href="https://ko-fi.com/aoze_support">Support Aoze on Ko-fi</a> ☕<br />第二話 → <a href="https://github.com/zero1fi/WindowsUltimate">Windows Ultimate</a>, to fix what slows your PC down.</sub>
+<sub><b>AOZE</b> ┃ made for aoxy, by <a href="https://github.com/zero1fi">zero</a> ┃ <a href="https://ko-fi.com/aoze_support">Support Aoze on Ko-fi</a> ☕<br />第二話 → <a href="https://github.com/zero1fi/WindowsUltimate">Windows Ultimate</a>, to fix what slows your PC down.</sub>
 
 </div>
