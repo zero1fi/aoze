@@ -1,0 +1,1 @@
+const a="zero1fi/aoze",r=`https://api.github.com/repos/${a}/releases?per_page=100`,o=/_x64-setup\.exe$/i;function c(t){return t.flatMap(e=>e.assets).filter(e=>o.test(e.name)).reduce((e,s)=>e+s.download_count,0)}function n(t=""){return"/".replace(/\/$/,"")+"/"+t.replace(/^\//,"")}const p=n("get/");export{r as A,p as D,n as h,c as i};
